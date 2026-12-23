@@ -152,7 +152,7 @@ function makeSample() {
 	}
 
 	var grad = g.createLinearGradient(0,0,0,h);
-	grad.addColorStop(0, '#0a1640'; grad.addColorStop(0.5, '#1d4a86');
+	grad.addColorStop(0, '#0a1640'); grad.addColorStop(0.5, '#1d4a86');
 	grad.addColorStop(0.85, '#2d6c80'); grad.addColorStop(1, '#1a3a3f');
 	g.fillStyle = grad; g.fillRect(0,0,w,h);
 	var pal = ['#f1d66a', '#9ad0e6', '#3e7fc1', '#fff3b8', '#5fa3c9', '#1c3f79'];

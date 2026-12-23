@@ -97,7 +97,7 @@
 		var s = getComputedStyle(document.documentElement);
 	// g(name, fallback): read one CSS var. .trim() removes stray spaces. 
 	// "A | B" means "use A, unless it's empty, then use B". 
-		function g(n, f) { return s.getPropertyvalue(n).trim() || f; }
+		function g(n, f) { return s.getPropertyValue(n).trim() || f; }
 		theme = { bg: g('--stage-bg', theme.bg), line: g('--stage-line', theme.line), text: g('--stage-text', theme.text) }; dirty = true; 
 } // colors changed, so redraw
 
@@ -140,7 +140,7 @@
 // ------- Example image (generated here, not a real image) -------
 
 function makeSample() {
-	var w = 360, h = 270, c = document.creatElement('canvas');
+	var w = 360, h = 270, c = document.createElement('canvas');
 	c.width = w; c.height = h;
 	var g = c.getContext('2d');
 	var s = 7;
